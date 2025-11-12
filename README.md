@@ -1,13 +1,11 @@
-# GitHub Codespaces ♥️ Express
+subtask 1
 
-Welcome to your shiny new Codespace running Express! We've got everything fired up and running for you to explore Express.
+Run `node question1.js < ./input/task1-input.txt`
 
-You've got a blank canvas to work on from a git perspective as well. There's a single initial commit with the what you're seeing right now - where you go from here is up to you!
+subtask 2
 
-Everything you do here is contained within this one codespace. There is no repository on GitHub yet. If and when you’re ready you can click "Publish Branch" and we’ll create your repository and push up your project. If you were just exploring then and have no further need for this code then you can simply delete your codespace and it's gone forever.
+Run `node question2.js < ./input/task2-input.txt`
 
-To run this application:
+subtask 3
 
-```
-npm start
-```
+Run `for f in input/task3/*.txt; do echo "Running $f:"; node question3.js < "$f"; echo; done`
